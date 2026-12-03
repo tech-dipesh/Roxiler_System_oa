@@ -7,7 +7,7 @@ export function AuthLayout({ title, text, children }: { title: string; text: str
         <p className="max-w-md text-muted">{text}</p>
       </section>
       <section className="flex items-center p-6 md:col-span-2 md:border-l md:border-line md:p-12">
-        <div className="w-full border border-line p-5 shadow-hard">{children}</div>
+        <div className="w-full border border-muted p-5 shadow-hard">{children}</div>
       </section>
     </main>
   )

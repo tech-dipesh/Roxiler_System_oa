@@ -21,10 +21,10 @@ function RateCell({ store, onDone }: { store: Store; onDone: () => void }) {
   return (
     <div className="flex flex-col gap-2">
       <div role="group" aria-label={`Rate ${store.name}`} className="flex gap-1">
-        {values.map((n) => <button key={n} type="button" aria-pressed={pick === n} onClick={() => { setPick(n) }} className={`size-11 border font-mono ${pick === n ? "border-accent bg-accent text-page" : "border-line"}`}>{n}</button>)}
+        {values.map((n) => <button key={n} type="button" aria-pressed={pick === n} onClick={() => { setPick(n) }} className={`size-11 border font-mono ${pick === n ? "border-accent bg-accent text-page" : "border-muted"}`}>{n}</button>)}
       </div>
       <button type="button" disabled={pick === 0 || busy} onClick={() => { void submit() }} className={`${buttonStyle("primary")} self-start`}>{busy ? "Saving..." : "Submit rating"}</button>
-      {error && <p role="alert" className="text-sm text-accent">{error}</p>}
+      {error && <p role="alert" className="text-sm text-danger">{error}</p>}
     </div>
   )
 }

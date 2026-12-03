@@ -35,7 +35,7 @@ function AccountMenu() {
         <span className="font-mono text-xs text-muted">{roleLabel[user.role]}</span>
       </button>
       {open && (
-        <div id="account-menu" className="absolute top-full right-0 z-20 mt-1 flex w-56 flex-col border border-line bg-page p-1 shadow-hard">
+        <div id="account-menu" className="absolute top-full right-0 z-20 mt-1 flex w-56 flex-col border border-muted bg-page p-1 shadow-hard">
           <p className="truncate px-3 py-2 font-mono text-xs text-muted">{user.email}</p>
           <Link to="/account" onClick={() => { setOpen(false) }} className="flex min-h-11 items-center px-3 text-sm hover:bg-line">Change password</Link>
           <button type="button" onClick={() => { void out() }} className="flex min-h-11 items-center px-3 text-left text-sm hover:bg-line">Log out</button>
