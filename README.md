@@ -1,11 +1,17 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo_dark.svg"><img alt="roxiler_oa logo" src="docs/logo_light.svg" width="72"></picture>
+
 # roxiler_oa
-Store rating app. Users rate stores from 1 to 5 and one login serves three roles: admin, normal user and store owner. The api is done, the web app comes next.
+
+Store rating app. Users rate stores from 1 to 5 and one login serves three roles: admin, normal user and store owner. Both the api and the web app are done.
 
 ## Tech stack
+
 - Express 5 and TypeScript: the api, run with bun
 - Prisma 7 and Postgres on Neon: the data
 - JWT in an httpOnly cookie and argon2id: auth
-- React with Vite: the web app, next stage
+- React 19 with Vite and react-router: the web app
+- Tailwind CSS v4: styling
+- Axios: requests, with one shared instance
 
 ## Architecture
 
@@ -29,6 +35,12 @@ cd api && pnpm generate && pnpm migrate --name init && pnpm seed
 ```bash
 cd api && pnpm dev
 ```
+
+```bash
+cd web && pnpm dev
+```
+
+The web app runs on `http://localhost:5173` and talks to the api on port 3000. Set `VITE_API` in `web/.env` only if the api is somewhere else.
 
 Seeded logins all use the password `Roxiler@123`: `admin@example.com`, `owner1@example.com`, `owner2@example.com`, `user1@example.com`, `user2@example.com`.
 

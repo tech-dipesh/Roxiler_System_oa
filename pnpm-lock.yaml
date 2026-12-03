@@ -6,8 +6,6 @@ settings:
 
 importers:
 
-  .: {}
-
   api:
     dependencies:
       '@node-rs/argon2':
