@@ -1,11 +1,7 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo_dark.svg"><img alt="roxiler_oa logo" src="docs/logo_light.svg" width="72"></picture>
-
 # roxiler_oa
-
 Store rating app. Users rate stores from 1 to 5 and one login serves three roles: admin, normal user and store owner. Both the api and the web app are done.
 
 ## Tech stack
-
 - Express 5 and TypeScript: the api, run with bun
 - Prisma 7 and Postgres on Neon: the data
 - JWT in an httpOnly cookie and argon2id: auth
@@ -13,16 +9,8 @@ Store rating app. Users rate stores from 1 to 5 and one login serves three roles
 - Tailwind CSS v4: styling
 - Axios: requests, with one shared instance
 
-## Architecture
-
-```mermaid
-flowchart LR
-    web ==> api ==> postgres
-```
-
 ## Quick start
-
-Fill `DB_URL` with the Neon direct connection (not the pooled one) and `JWTKEY` with `openssl rand -base64 32`.
+Add the db url on the .env
 
 ```bash
 pnpm i && cp api/.env.example api/.env
@@ -68,4 +56,4 @@ GET    /owner/dashboard        average rating and the users who rated
 
 List routes take `sort`, `order` (asc or desc), `page` and `limit`.
 
-Thanks for taking the time to review this.
+Thanks.
