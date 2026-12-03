@@ -32,6 +32,20 @@ The web app runs on `http://localhost:5173` and talks to the api on port 3000. S
 
 Seeded logins all use the password `Roxiler@123`: `admin@example.com`, `owner1@example.com`, `owner2@example.com`, `user1@example.com`, `user2@example.com`.
 
+
+<p>
+<img src="docs/admin.png" alt="Admin Dashboard" width="32%">
+<img src="docs/owner.png" alt="Owner Dashboard" width="32%">
+<img src="docs/normal-user.png" alt="Normal Dashboard" width="32%">
+</p>
+<p>
+<img src="docs/login.png" alt="Login Page" width="32%">
+<img src="docs/signup.png" alt="Signup Page" width="32%">
+<img src="docs/change_password.png" alt="Change Page" width="32%">
+</p>
+
+
+
 ## Api
 
 ```text
